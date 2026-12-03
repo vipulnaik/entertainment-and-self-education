@@ -65,7 +65,7 @@ create table consumption(
   - 2025-09-20 The Divorce Insurance (Korean) (Amazon Video)
   - 2025-11-15 Squid Game: The Challenge: Season 2 (English) (Netflix)
   - 2026-05-09 ER: Season 7 (English) (Hulu)
-  - 2026-05-28 Tokyo MPD PR Unit 2 (Japanese) (Viki)
+  - 2026-05-28-2026-12-02 Tokyo MPD PR Unit 2 (Japanese) (Viki) (words learned: PR, arrest, prison, bomb, for the sake of, hostage, responsibility, politics)
   - 2026-08-30 99.9 Criminal Lawyer: Season 2 (rewatch / re-listen) (Viki)
   - 2026-10-11 Rome: Season 1 (English) (HBO)
   - 2026-10-15-2026-11-12 The Judge from Hell (Korean) (Hulu)
