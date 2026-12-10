@@ -68,7 +68,7 @@ create table consumption(
   - 2026-10-11 Rome: Season 1 (English) (HBO)
   - 2026-11-01-2026-11-27 (past midnight from 2026-11-26) Moving: Season 1 (rewatch / re-listen) (Hulu)
   - 2026-11-22 Strong Woman Do Bong-soon (Korean) (Viki)
-  - 2026-11-28 (past midnight from 2026-11-27) Happiness (rewatch / re-listen) (Viki)
+  - 2026-11-28 (past midnight from 2026-11-27)-2026-12-10 (past midnight from 2026-12-09) Happiness (rewatch / re-listen) (Viki)
  */
 
 /* MasterClass stuff */
