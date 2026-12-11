@@ -64,11 +64,11 @@ create table consumption(
   - 2025-09-20 The Divorce Insurance (Korean) (Amazon Video)
   - 2025-11-15 Squid Game: The Challenge: Season 2 (English) (Netflix)
   - 2026-05-09 ER: Season 7 (English) (Hulu)
-  - 2026-08-30 99.9 Criminal Lawyer: Season 2 (rewatch / re-listen) (Viki)
+  - 2026-08-30-2026-12-11 (past midnight from 2026-12-10) 99.9 Criminal Lawyer: Season 2 (rewatch / re-listen) (Viki) (words learned: witness, case, toothpick)
   - 2026-10-11 Rome: Season 1 (English) (HBO)
-  - 2026-11-01-2026-11-27 (past midnight from 2026-11-26) Moving: Season 1 (rewatch / re-listen) (Hulu)
+  - 2026-11-01-2026-11-27 (past midnight from 2026-11-26) Moving: Season 1 (rewatch / re-listen) (Hulu) (words learned: fly, float)
   - 2026-11-22 Strong Woman Do Bong-soon (Korean) (Viki)
-  - 2026-11-28 (past midnight from 2026-11-27)-2026-12-10 (past midnight from 2026-12-09) Happiness (rewatch / re-listen) (Viki)
+  - 2026-11-28 (past midnight from 2026-11-27)-2026-12-10 (past midnight from 2026-12-09) Happiness (rewatch / re-listen) (Viki) (words learned: infection / infected, antibody)
  */
 
 /* MasterClass stuff */
