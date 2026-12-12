@@ -69,6 +69,7 @@ create table consumption(
   - 2026-11-01-2026-11-27 (past midnight from 2026-11-26) Moving: Season 1 (rewatch / re-listen) (Hulu) (words learned: fly, float)
   - 2026-11-22 Strong Woman Do Bong-soon (Korean) (Viki)
   - 2026-11-28 (past midnight from 2026-11-27)-2026-12-10 (past midnight from 2026-12-09) Happiness (rewatch / re-listen) (Viki) (words learned: infection / infected, antibody)
+  - 2026-12-11 Revenant (rewatch / re-listen) (Hulu)
  */
 
 /* MasterClass stuff */
