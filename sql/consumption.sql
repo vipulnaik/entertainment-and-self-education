@@ -67,6 +67,7 @@ create table consumption(
   - 2026-10-11 Rome: Season 1 (English) (HBO)
   - 2026-11-22 Strong Woman Do Bong-soon (Korean) (Viki)
   - 2026-12-11-2026-12-17 Revenant (rewatch / re-listen) (Hulu) (words: akki (evil spirit), daejanggi (juvenile ghost), daenggi (hair accessory), both words for corpse (siche and shishin)
+  - 2026-12-17 Laughing Buddha (rewatch / re-listen) (Amazon Prime)
  */
 
 /* MasterClass stuff */
