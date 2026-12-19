@@ -68,6 +68,7 @@ create table consumption(
   - 2026-11-22 Strong Woman Do Bong-soon (Korean) (Viki)
   - 2026-12-11-2026-12-17 Revenant (rewatch / re-listen) (Hulu) (words: akki (evil spirit), daejanggi (juvenile ghost), daenggi (hair accessory), both words for corpse (siche and shishin)
   - 2026-12-17-2026-12-18 Laughing Buddha (rewatch / re-listen) (Amazon Prime) (words: shop, thief, son-in-law, smile)
+  - 2026-12-18 An Incurable Case of Love (rewatch / re-listen) (Viki)
  */
 
 /* MasterClass stuff */
