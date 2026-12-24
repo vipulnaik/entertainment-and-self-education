@@ -68,8 +68,8 @@ create table consumption(
   - 2026-11-22 Strong Woman Do Bong-soon (Korean) (Viki)
   - 2026-12-11-2026-12-17 Revenant (rewatch / re-listen) (Hulu) (words: akki (evil spirit), daejanggi (juvenile ghost), daenggi (hair accessory), both words for corpse (siche and shishin)
   - 2026-12-17-2026-12-18 Laughing Buddha (rewatch / re-listen) (Amazon Prime) (words: shop, thief, son-in-law, smile)
-  - 2026-12-18 An Incurable Case of Love (rewatch / re-listen) (Viki)
-  - 2026-12-21 (past midnight from 2026-12-20)-2026-12-24 (past midnight from 2026-12-23) The Family Man: Season 1 (rewatch / re-listen) (Amazon Prime)
+  - 2026-12-18 An Incurable Case of Love (rewatch / re-listen) (Viki) (words: yu for hero, mao for vilain, sleep, strategy, reality, now, ganseg for rock; reviewed bengyo for study)
+  - 2026-12-21 (past midnight from 2026-12-20)-2026-12-24 (past midnight from 2026-12-23) The Family Man: Season 1 (rewatch / re-listen) (Amazon Prime) (words: सड़कछाप , आग़ाज़ , आगाह , बखेड़ा , तराज़ ; reviewed तफ़तीश, दहशत, मुकम्मल , मुक़र्रर , निहायती , and various Urdu politics words like वज़ीर-ए-आज़म)
  */
 
 /* MasterClass stuff */
