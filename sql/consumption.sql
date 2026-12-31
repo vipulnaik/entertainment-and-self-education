@@ -69,7 +69,7 @@ create table consumption(
   - 2026-12-18-2026-12-26 (past midnight from 2026-12-25) An Incurable Case of Love (rewatch / re-listen) (Viki) (words: yu for hero, mao for vilain, sleep, strategy, reality, now, ganseg for rock, apology, my, bride; reviewed bengyo for study)
   - 2026-12-21 (past midnight from 2026-12-20)-2026-12-24 (past midnight from 2026-12-23) The Family Man: Season 1 (rewatch / re-listen) (Amazon Prime) (words: सड़कछाप , आग़ाज़ , आगाह , बखेड़ा , तराज़ ; reviewed तफ़तीश, दहशत, मुकम्मल , मुक़र्रर , निहायती , and various Urdu politics words like वज़ीर-ए-आज़म)
   - 2026-12-26-2026-12-29 The Family Man: Season 2 (rewatch / re-listen) (Amazon Prime) (words: fazal, allah taala, refresh: silsila; Tamil refresh)
-  - 2026-12-29 The Family Man: Season 3 (rewatch / re-listen) (Amazon Prime)
+  - 2026-12-29 The Family Man: Season 3 (rewatch / re-listen) (Amazon Prime) (words: mulaazim, ghongha)
  */
 
 /* MasterClass stuff */
