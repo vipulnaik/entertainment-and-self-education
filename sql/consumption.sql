@@ -21,7 +21,7 @@ create table consumption(
   - 2021-05-16 Girl from Nowhere (Netflix)
   - 2021-10-11 Niki Nakayama Modern Japanese Cooking (MasterClass)
   - 2021-11-30 Reply 1988 (Viki)
-  - 2022-03-25 The Untamed (Viki)
+  - 2022-03-25-2026-12-31 (past midnight from 2026-12-30) The Untamed (Viki) (words: xianbei like Korean sunbae; revenge and anger (similar to their Korean and maybe Japanese counterparts), young lord, elder brother (ge ge), second brother (er ge), but (buguo), so (suoyi), yes (shu), reinforced ah for addressing people, jiejie for elder sister, shui for water, xiao for young/small, standard vocabulary like I, you, what, why, understood)
   - 2022-05-10 Elite (Netflix)
   - 2022-05-30 Gone Girl (Freevee) -- it's no longer on Freevee so I may never finish it
   - 2022-05-31 Mumbai Meri Jaan (Netflix)
